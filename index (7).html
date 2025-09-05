@@ -1,0 +1,147 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Rajalakshmi R — Student Portfolio</title>
+  <meta name="description" content="Student portfolio of Rajalakshmi R">
+  <style>
+    :root{
+      --bg: #f7fbff;
+      --card: #ffffff;
+      --accent: #6c63ff;
+      --muted: #6b7280;
+      --glass: rgba(255,255,255,0.6);
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,#eef2ff 0%,var(--bg) 100%);color:#111}
+    .container{max-width:980px;margin:36px auto;padding:20px}
+    .grid{display:grid;grid-template-columns:320px 1fr;gap:28px;align-items:start}/* Sidebar */
+.card{background:var(--card);border-radius:16px;padding:22px;box-shadow:0 8px 30px rgba(16,24,40,0.06)}
+.profile{display:flex;flex-direction:column;align-items:center;text-align:center}
+.avatar{width:160px;height:160px;border-radius:50%;overflow:hidden;border:6px solid var(--glass);box-shadow:0 6px 18px rgba(17,24,39,0.06)}
+.avatar img{width:100%;height:100%;object-fit:cover;display:block}
+h1{font-size:24px;margin:12px 0 4px}
+p.role{margin:0;color:var(--muted);font-weight:600}
+.contact{margin-top:14px;width:100%}
+.contact a{display:block;padding:10px;border-radius:10px;text-decoration:none;color:#111;margin:8px 0;background:linear-gradient(90deg,rgba(108,99,255,0.06),transparent);font-weight:600}
+
+/* Main */
+.hero{display:flex;justify-content:space-between;align-items:center}
+.hero h2{margin:0;font-size:20px}
+.buttons{display:flex;gap:10px}
+.btn{padding:10px 14px;border-radius:10px;background:var(--accent);color:white;text-decoration:none;font-weight:600}
+
+section{margin-top:18px}
+.section-title{display:flex;justify-content:space-between;align-items:center}
+.skills{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.skill{padding:8px 10px;border-radius:999px;background:linear-gradient(90deg,rgba(108,99,255,0.08),transparent);font-weight:600}
+
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:12px}
+.project{padding:12px;border-radius:12px;background:linear-gradient(180deg,rgba(6,95,70,0.02),transparent)}
+.muted{color:var(--muted)}
+
+footer{margin-top:28px;text-align:center;color:var(--muted);font-size:14px}
+
+@media (max-width:860px){
+  .grid{grid-template-columns:1fr;}
+  .avatar{width:140px;height:140px}
+}
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="grid">
+      <!-- SIDEBAR -->
+      <aside class="card">
+        <div class="profile">
+          <div class="avatar">
+            <!-- Replace 'profile.jpg' with your photo file in the same folder -->
+            <img src="https://uploads.onecompiler.io/43v8npeyv/43vqb8kjd/rajalakshmi.jpeg" alt="Rajalakshmi R — profile photo">
+          </div>
+          <h1>Rajalakshmi R</h1>
+          <p class="role">Student • Open to internships</p><div class="contact">
+        <a href="tel:9342739170">📞 9342739170</a>
+        <a href="bakiyalakshmi2218@gmail.com">✉️ bakiyalakshmi2218@gmail.com</a>
+      </div>
+    </div>
+
+    <section>
+      <h3>Quick Info</h3>
+      <p class="muted">Based on the details provided. Edit this section to add your college, course, year, or location.</p>
+    </section>
+
+    <section>
+      <h3>Skills</h3>
+      <div class="skills">
+        <span class="skill">HTML</span>
+        <span class="skill">CSS</span>
+        <span class="skill">JavaScript</span>
+        <span class="skill">Python</span>
+      </div>
+    </section>
+  </aside>
+
+  <!-- MAIN -->
+  <main>
+    <div class="card">
+      <div class="hero">
+        <div>
+          <h2>About me</h2>
+          <p class="muted">Hi! I'm <strong>Rajalakshmi R</strong>. I'm a student who enjoys learning web development and building small projects. This portfolio is a simple starting point — personalize it with your projects, education, and accomplishments.</p>
+        </div>
+        <div class="buttons">
+          <a class="btn" href="#projects">View Projects</a>
+          <a class="btn" href="bakiyalakshmi2218@gmail.com">Contact</a>
+        </div>
+      </div>
+
+      <section id="projects">
+        <div class="section-title">
+          <h3>Projects</h3>
+          <span class="muted">(Add links or screenshots)</span>
+        </div>
+        <div class="projects">
+          <article class="project">
+            <h4>Project 1 — Portfolio site</h4>
+            <p class="muted">A simple responsive portfolio built with HTML &amp; CSS.</p>
+          </article>
+
+          <article class="project">
+            <h4>Project 2 — To-do app</h4>
+            <p class="muted">A small JavaScript to‑do application to practice DOM and localStorage.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="education">
+        <div class="section-title"><h3>Education</h3><span class="muted">Add your degree / year</span></div>
+        <p class="muted">Example:BSc Computer Science </p>
+      </section>
+
+      <section id="contact">
+        <div class="section-title"><h3>Contact</h3><span class="muted">Reach out for internships or projects</span></div>
+        <p>If you'd like to be contacted, use the email link or phone link shown on the left, or send a message using the form below.</p>
+        <form onsubmit="alert('This is a static demo. Replace the action with a form handler or use mailto links.');return false;">
+          <div style="display:flex;gap:8px;flex-direction:column;max-width:520px;">
+            <input name="nmae" placeholder="name" style="padding:10px;border-radius:8px;border:1px solid #e6e9ef">
+            <input name="email" placeholder="email" style="padding:10px;border-radius:8px;border:1px solid #e6e9ef">
+            <textarea name="message" placeholder="message" rows="5" style="padding:10px;border-radius:8px;border:1px solid #e6e9ef"></textarea>
+            <button class="btn" type="submit" style="width:140px">Send</button>
+          </div>
+        </form>
+      </section>
+    </div>
+
+    <footer>
+      <p>Made with care • Replace the sample content with your real projects and details.</p>
+    </footer>
+
+  </main>
+</div>
+  </div>
+</body>
+</html>
